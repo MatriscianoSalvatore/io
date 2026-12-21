@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://salvatorematrisciano.com/</loc><lastmod>2026-11-16</lastmod><priority>1.0</priority></url>
-  <url><loc>https://salvatorematrisciano.com/bio</loc><lastmod>2026-11-16</lastmod><priority>0.9</priority></url>
-  <url><loc>https://salvatorematrisciano.com/about</loc><lastmod>2026-11-16</lastmod><priority>0.9</priority></url>
+  <url><loc>https://salvatorematrisciano.com/bio</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
+  <url><loc>https://salvatorematrisciano.com/about</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
   <url><loc>https://salvatorematrisciano.com/deloitte</loc><lastmod>2026-08-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://salvatorematrisciano.com/deloitte01</loc><lastmod>2026-08-02</lastmod></url>
   <url><loc>https://salvatorematrisciano.com/deloitte02</loc><lastmod>2026-08-02</lastmod></url>
@@ -16,6 +16,7 @@
   <url><loc>https://salvatorematrisciano.com/keiken</loc><lastmod>2026-08-02</lastmod></url>
   <url><loc>https://salvatorematrisciano.com/remoteControlCar</loc><lastmod>2026-08-02</lastmod></url>
   <url><loc>https://salvatorematrisciano.com/compass</loc><lastmod>2026-08-02</lastmod></url>
+  <url><loc>https://salvatorematrisciano.com/london26</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://salvatorematrisciano.com/df26</loc><lastmod>2026-11-07</lastmod><priority>0.7</priority></url>
   <url><loc>https://salvatorematrisciano.com/ai-on-device</loc><lastmod>2026-11-07</lastmod><priority>0.7</priority></url>
   <url><loc>https://salvatorematrisciano.com/berlin25</loc><lastmod>2026-08-02</lastmod><priority>0.7</priority></url>
